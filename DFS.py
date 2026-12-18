@@ -11,7 +11,7 @@ def dfs(graph, start):
         result.append(current)
 
         neighbors = graph.get_neighbors(current)
-        for neighbor in neighbors:
+        for neighbor in reversed(neighbors):
             if neighbor not in visited:
                 visited.add(neighbor)
                 stack.append(neighbor)
